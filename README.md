@@ -23,7 +23,6 @@ In this workshop, we have our own service which calls external dependency - Goog
 ## Описание основных файлов
 - main/java/org/mycompany/MyTranslationService.java - основной класс для обращения к Google Api
 - main/java/org/mycompany/MyTranslationServiceException.java - класс для исключения(RuntimeException) по обращению к сервису Google API
-- main/java/org/mycompany/Main.java - исполняемая программа для пробного перевода("Hello world." чисто для себя, побаловаться)
 
 - test/java/org/mycompany/MyTranslationServiceTest_TODO.java - интеграционные тесты задания
 
